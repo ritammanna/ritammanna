@@ -4,7 +4,7 @@
 
 🌐 **Portfolio:** [ritammanna.github.io/portfolio](https://ritammanna.github.io/portfolio/)  
 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)  
-📧 **Email:** your.email@example.com
+📧 **Email:** ritammanna084@gmail.com
 
 ---
 
